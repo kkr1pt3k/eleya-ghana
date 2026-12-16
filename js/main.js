@@ -34,7 +34,7 @@
   if (header) {
     header.className = 'site-header';
     header.innerHTML =
-      (C.draft ? '<div class="draft-banner">Preview site · prices and contact details coming soon</div>' : '') +
+      (C.draft ? '<div class="draft-banner">Preview site · prices coming soon</div>' : '') +
       '<div class="wrap">' +
       '<a class="logo" href="index.html" aria-label="ELEYA Ghana home"><b>ELEYA</b><small>GHANA</small></a>' +
       '<nav class="nav" id="nav" aria-label="Main">' + nav + '</nav>' +
@@ -74,7 +74,7 @@
   /* ---------- Shared bits ---------- */
   document.querySelectorAll('[data-wa]').forEach(function (a) {
     a.href = wa(a.getAttribute('data-wa'));
-    if (C.whatsapp && a.hasAttribute('data-wa-number')) a.textContent = '+' + C.whatsapp;
+    if (C.phone && a.hasAttribute('data-wa-number')) a.textContent = C.phone;
   });
   document.querySelectorAll('[data-social]').forEach(function (el) {
     var s = [];

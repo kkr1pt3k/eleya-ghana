@@ -1,7 +1,8 @@
 // ELEYA site settings. Fill these in and every page updates.
 window.ELEYA = {
   // WhatsApp number in international format, digits only. Example: "233241234567"
-  whatsapp: "",
+  whatsapp: "233549853381",
+  phone: "+233 54 985 3381",
   instagram: "",        // e.g. "eleya.gh" (no @)
   tiktok: "",           // e.g. "eleya.gh" (no @)
   location: "[Area, City]",
