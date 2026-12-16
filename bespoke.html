@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bespoke · ELEYA Ghana</title>
+<meta name="description" content="ELEYA Ghana: ready-to-wear and bespoke fashion. Where elegance meets intention.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="bespoke">
+<header id="site-header"></header>
+<main>
+
+<section class="wrap page-title">
+  <p class="eyebrow">Made for you</p>
+  <h1>BESPOKE</h1>
+  <p>A piece designed and sewn to your measurements, for your occasion. Typical turnaround is <span data-cfg="bespokeTurnaround">[X] weeks</span> from deposit.</p>
+</section>
+
+<section class="section dark" style="margin-top:40px">
+  <div class="wrap">
+    <p class="eyebrow">The process</p>
+    <h2 style="font-size:clamp(40px,6vw,56px);margin-bottom:48px">FROM IDEA TO FITTING</h2>
+    <ol class="steps">
+      <li><div class="n">01</div><h3>Consultation</h3><p class="muted">Send your idea, a style picture and your date. We will talk fabric, fit and price.</p></li>
+      <li><div class="n">02</div><h3>Measurements</h3><p class="muted">Visit for a fitting, or send your measurements using the guide below.</p></li>
+      <li><div class="n">03</div><h3>70% deposit</h3><p class="muted">Your deposit confirms the order and production begins.</p></li>
+      <li><div class="n">04</div><h3>Fitting &amp; finish</h3><p class="muted">We fine-tune the fit where needed and finish your piece.</p></li>
+      <li><div class="n">05</div><h3>Balance &amp; delivery</h3><p class="muted">Pay the 30% balance on completion, then pick up or we deliver.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">Start here</p>
+      <h2 style="font-size:clamp(40px,6vw,56px);margin-bottom:12px">REQUEST A PIECE</h2>
+      <p class="muted" style="margin:0 0 8px">Fill this in and it opens WhatsApp with your request ready to send. Nothing is stored on this site.</p>
+      <form id="bespoke-form" class="form-grid">
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" required autocomplete="name"></div>
+        <div class="field"><label for="f-occ">Occasion</label>
+          <select id="f-occ" name="occasion"><option>Wedding guest</option><option>Bridal / engagement</option><option>Birthday</option><option>Work</option><option>Everyday</option><option>Other</option></select></div>
+        <div class="field"><label for="f-date">Date needed</label><input id="f-date" name="date" type="date"></div>
+        <div class="field"><label for="f-budget">Budget (optional)</label><input id="f-budget" name="budget" placeholder="e.g. GH₵ 1,500"></div>
+        <div class="field full"><label for="f-idea">Describe your idea</label><textarea id="f-idea" name="idea" required placeholder="Style, colour, fabric, anything you have in mind"></textarea></div>
+        <div class="field full"><button class="btn block" type="submit">Send request on WhatsApp</button></div>
+      </form>
+    </div>
+    <div id="measure">
+      <p class="eyebrow">Measuring at home</p>
+      <h2 style="font-size:clamp(40px,6vw,56px);margin-bottom:12px">MEASUREMENT GUIDE</h2>
+      <p class="muted" style="margin:0 0 16px">Use a soft tape, wear light clothing, and keep the tape snug but not tight. Measure in inches.</p>
+      <ul class="measure">
+        <li><b>Bust</b><span>Around the fullest part of your chest.</span></li>
+        <li><b>Under-bust</b><span>Around your ribcage, just under the bust.</span></li>
+        <li><b>Waist</b><span>Around your natural waist, the narrowest part.</span></li>
+        <li><b>Hips</b><span>Around the fullest part of your hips.</span></li>
+        <li><b>Shoulder</b><span>From the edge of one shoulder to the other, across the back.</span></li>
+        <li><b>Arm length</b><span>From the shoulder edge to where you want the sleeve to end.</span></li>
+        <li><b>Full length</b><span>From the shoulder down to where you want the hem.</span></li>
+        <li><b>Height</b><span>Without shoes.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
