@@ -18,7 +18,7 @@ window.PRODUCTS = [
     category: "Kaftans",
     price: null,
     colours: ["Wine", "Gold"],
-    images: ["drape-kaftan-wine.jpg"],
+    images: ["drape-kaftan-wine.jpg", "drape-kaftan-gold.jpg"],
     description: "A batwing satin kaftan with a fitted V-neck bodice and soft gathers that fall from the waist.",
     featured: true
   },
