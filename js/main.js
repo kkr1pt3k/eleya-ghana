@@ -97,6 +97,11 @@
       '</a>';
   }
 
+  /* Respect reduced-motion: no autoplay, give controls instead */
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('video[autoplay]').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+  }
+
   /* ---------- Home ---------- */
   if (page === 'home') {
     var f = document.getElementById('featured');

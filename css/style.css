@@ -102,6 +102,11 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; letter-spacing: 1px;
 .look { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px; }
 .look img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 25%; background: var(--stone); }
 
+/* Video reel */
+.reel { display: grid; grid-template-columns: minmax(0, 380px) 1fr; gap: 72px; align-items: center; }
+.reel-video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #1a1a1a; display: block; }
+@media (max-width: 760px) { .reel { grid-template-columns: 1fr; gap: 36px; } .reel-video { max-width: 340px; margin: 0 auto; } }
+
 /* Steps */
 .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 32px; }
 .steps li { border-top: 1px solid #4a4a4a; padding-top: 20px; }
