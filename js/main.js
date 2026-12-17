@@ -151,7 +151,7 @@
       ['UK 6', 'UK 8', 'UK 10', 'UK 12', 'UK 14', 'UK 16', 'UK 18', 'Made to my measurements'].map(function (s) { return '<option>' + s + '</option>'; }).join('') +
       '</select></div>' +
       '<div class="field"><a class="btn block" id="order">Order on WhatsApp</a></div>' +
-      '<div class="note"><strong>Payment:</strong> a 70% deposit confirms your order and starts production. The 30% balance is due on completion, before pickup or delivery.</div>' +
+      '<div class="note"><strong>Payment:</strong> ready-to-wear is paid in full before dispatch. Want it made to your measurements? That is a bespoke order: 70% deposit to start, 30% balance on completion.</div>' +
       '<details><summary>Delivery</summary><p>' + esc(C.delivery) + '</p></details>' +
       '<details><summary>Sizing &amp; fit</summary><p>Between sizes, or want it adjusted? Choose "Made to my measurements" and we will guide you. See the <a href="bespoke.html#measure">measurement guide</a>.</p></details>' +
       '</div></div>';

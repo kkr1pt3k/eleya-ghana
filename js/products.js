@@ -33,8 +33,8 @@ window.PRODUCTS = [
     featured: true
   },
   {
-    id: "pleated-lapel-set",
-    name: "Pleated Lapel Set",
+    id: "lana-set",
+    name: "Lana Set",
     category: "Sets",
     price: null,
     colours: ["Navy", "Rust", "Cream"],
@@ -73,12 +73,12 @@ window.PRODUCTS = [
     description: "A high-waisted skirt in an abstract print with a dramatic handkerchief hem. Pairs with the Organza Halter Top."
   },
   {
-    id: "one-shoulder-dress",
-    name: "One-Shoulder Print Dress",
+    id: "sahara-ruched-dress",
+    name: "Sahara Ruched Dress",
     category: "Dresses",
     price: null,
     colours: ["Red print"],
     images: ["one-shoulder-dress.jpg"],
-    description: "An off-the-shoulder print dress with a belted waist and a gathered, draped skirt."
+    description: "An off-the-shoulder print dress with a belted waist and a ruched, draped skirt."
   }
 ];
