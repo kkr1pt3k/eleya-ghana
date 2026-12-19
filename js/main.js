@@ -34,7 +34,7 @@
   if (header) {
     header.className = 'site-header';
     header.innerHTML =
-      (C.draft ? '<div class="draft-banner">Preview site · prices coming soon</div>' : '') +
+      (C.draft ? '<div class="draft-banner">Preview site</div>' : '') +
       '<div class="wrap">' +
       '<a class="logo" href="index.html" aria-label="ELEYA Ghana home"><b>ELEYA</b><small>GHANA</small></a>' +
       '<nav class="nav" id="nav" aria-label="Main">' + nav + '</nav>' +
