@@ -60,11 +60,11 @@ window.PRODUCTS = [
     colours: ["Grey"],
     images: ["organza-halter-top.jpg", "organza-set-grey.jpg"],
     contain: true,
-    description: "A gathered organza halter top with a soft bubble shape. Pairs with the Hanky-Hem Skirt."
+    description: "A gathered organza halter top with a soft bubble shape. Pairs with the Zeno Skirt."
   },
   {
-    id: "hanky-hem-skirt",
-    name: "Hanky-Hem Skirt",
+    id: "zeno-skirt",
+    name: "Zeno Skirt",
     category: "Separates",
     price: 300,
     colours: ["Grey print"],
