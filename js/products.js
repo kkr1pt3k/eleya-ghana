@@ -36,7 +36,7 @@ window.PRODUCTS = [
     id: "lana-set",
     name: "Lana Set",
     category: "Sets",
-    price: null,
+    price: 650,
     colours: ["Navy", "Rust", "Cream"],
     images: ["lapel-set-navy.jpg", "lapel-set-rust.jpg", "lapel-set-cream.jpg"],
     description: "A sleeveless vest with a pleated lapel and peplum hem, paired with high-waisted wide-leg trousers.",
