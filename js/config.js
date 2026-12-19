@@ -3,7 +3,7 @@ window.ELEYA = {
   // WhatsApp number in international format, digits only. Example: "233241234567"
   whatsapp: "233549853381",
   phone: "+233 54 985 3381",
-  instagram: "",        // e.g. "eleya.gh" (no @)
+  instagram: "eleya.gh",        // e.g. "eleya.gh" (no @)
   tiktok: "",           // e.g. "eleya.gh" (no @)
   location: "[Area, City]",
   delivery: "[Pickup at the studio, or delivery within Accra. Nationwide and international on request.]",

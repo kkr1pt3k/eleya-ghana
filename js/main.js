@@ -78,9 +78,9 @@
   });
   document.querySelectorAll('[data-social]').forEach(function (el) {
     var s = [];
-    if (C.instagram) s.push('@' + C.instagram + ' (Instagram)');
-    if (C.tiktok) s.push('@' + C.tiktok + ' (TikTok)');
-    if (s.length) el.textContent = s.join(' · ');
+    if (C.instagram) s.push('<a href="https://instagram.com/' + esc(C.instagram) + '">@' + esc(C.instagram) + '</a> (Instagram)');
+    if (C.tiktok) s.push('<a href="https://tiktok.com/@' + esc(C.tiktok) + '">@' + esc(C.tiktok) + '</a> (TikTok)');
+    if (s.length) el.innerHTML = s.join(' · ');
   });
   document.querySelectorAll('[data-cfg]').forEach(function (el) {
     var k = el.getAttribute('data-cfg');
